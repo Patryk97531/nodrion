@@ -5,18 +5,14 @@
 [App Store](https://apps.apple.com/pl/app/nodrion/id6764873069) · [Google Play](https://play.google.com/store/apps/details?id=com.nodrionapp.nodrion) · [Website](https://www.nodrionapp.com)
 
 <p align="center">
-  <img src="media/demo.gif" width="270" alt="Nodrion: card feed, knowledge map and a mini-game">
-</p>
-
-<p align="center"><b><a href="media/demo.mp4">Watch the full walkthrough (1:42)</a></b></p>
-
-<p align="center">
   <img src="media/01-feed.png" width="150" alt="Card feed">
   <img src="media/02-ai-tutor.png" width="150" alt="AI tutor (Deep Dive)">
   <img src="media/03-quiz.png" width="150" alt="Quiz">
   <img src="media/04-knowledge-map.png" width="150" alt="Knowledge map">
   <img src="media/05-games.png" width="150" alt="Mini-game">
 </p>
+
+<p align="center"><b><a href="https://github.com/Patryk97531/nodrion/raw/main/media/demo.mp4">Download the full walkthrough video (1:42, MP4)</a></b></p>
 
 > The recording shows the **next version of the app (React Native)**, currently in testing on a test account. The version in the stores today is the previous one, built as a web app in a native shell. The interface language in the recording is Polish; the app also runs in English.
 
